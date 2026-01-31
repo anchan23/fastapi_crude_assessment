@@ -1,0 +1,13 @@
+<h2>Notes</h2> 
+<form action="/add" method="post">
+     <input name="title" placeholder="Title" required>
+      <input name="content" placeholder="Content" required> 
+      <button>Add</button> 
+ </form>
+ <ul> {% for note in notes %} 
+    <li> 
+        <b>{{note[1]}}</b> - {{note[2]}}
+         <a href="/delete/{{note[0]}}">Delete</a>
+    </li> 
+         {% endfor %} 
+ </ul>
